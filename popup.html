@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>AI Agent MVP</title>
+<style>
+body{font-family: Arial, sans-serif; width: 420px; padding:12px}
+textarea{width:100%;height:80px}
+pre{background:#f6f6f6;padding:10px;border-radius:6px;max-height:220px;overflow:auto}
+button{margin-top:8px}
+.meta{margin-top:6px;font-size:13px}
+</style>
+</head>
+<body>
+<h3>AI Agent (MVP)</h3>
+<textarea id="query" placeholder="Type your question or paste text..."></textarea>
+<div>
+<button id="ask">Ask (auto)</button>
+<button id="ask-key">Ask (keyword)</button>
+<button id="ask-sem">Ask (semantic)</button>
+</div>
+
+
+<div class="meta">
+<strong>Best match:</strong>
+<pre id="best">(none)</pre>
+<div id="info"></div>
+<button id="traceBtn">Toggle Trace</button>
+<pre id="trace" style="display:none"></pre>
+</div>
+
+
+<script src="popup.js"></script>
+</body>
+</html>
